@@ -1,0 +1,17 @@
+buildscript {
+    repositories { google(); mavenCentral() }
+    dependencies { classpath 'org.jetbrains.kotlin:kotlin-gradle-plugin:2.4.10' }
+}
+plugins { id 'com.android.application' version '9.3.2' }
+android {
+    namespace 'com.vyro.live'
+    compileSdk 36
+    defaultConfig {
+        applicationId 'com.vyro.live'
+        minSdk 29
+        targetSdk 35
+        versionCode 1
+        versionName '0.1'
+    }
+}
+dependencies { implementation 'com.github.pedroSG94.RootEncoder:library:2.8.1' }
